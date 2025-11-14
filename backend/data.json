@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b",
+      "login": "admin",
+      "passwordHash": "$2b$10$.cXVVK84F7ltADTRmYnXieABuzZS/sSF07Xpcbllyg0sQ1G35FCie",
+      "names": "Admin",
+      "surnames": "Sistema",
+      "docTypeId": "doctype-cc",
+      "docNumber": "0000",
+      "gender": "M",
+      "email": "admin@example.com",
+      "phone": "3000000000",
+      "roleId": "role-super",
+      "roleName": "Super Administrador",
+      "birthDate": "1990-01-01",
+      "estado": true,
+      "createdAt": "2025-11-10T17:22:03.264Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "b47cba2b-2efb-4443-9949-5f4e19a66c15",
+      "login": "admin2",
+      "passwordHash": "$2b$10$VycxQ/e9oID0C9sHkAGDIOWAvF0UXY0XChx8sLx0Nj6aXmuTzXBT.",
+      "names": "davgue",
+      "surnames": "",
+      "docTypeId": "",
+      "docNumber": "",
+      "gender": "M",
+      "email": "",
+      "phone": "",
+      "roleId": "role-super",
+      "roleName": "Super Administrador",
+      "birthDate": "",
+      "estado": true,
+      "createdAt": "2025-11-14T19:15:43.503Z",
+      "createdBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role-super",
+      "name": "Super Administrador",
+      "estado": true,
+      "createdAt": "2025-11-10T16:54:48.530Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "b763bdc3-9798-4e46-b09a-94a0ee5bd5ab",
+      "name": "Admin",
+      "estado": true,
+      "createdAt": "2025-11-14T19:16:49.067Z",
+      "createdBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b",
+      "deletedAt": "2025-11-14T19:33:08.050Z",
+      "deletedBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b",
+      "updatedAt": "2025-11-14T19:33:11.033Z",
+      "updatedBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b"
+    }
+  ],
+  "doctypes": [
+    {
+      "id": "doctype-cc",
+      "code": "CC",
+      "name": "Cédula de ciudadanía",
+      "estado": true,
+      "createdAt": "2025-11-10T16:54:48.530Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "5db5bc24-94d6-47d0-b692-a1e7bf0b1d6c",
+      "code": "41343342",
+      "name": "davgue",
+      "estado": true,
+      "createdAt": "2025-11-14T19:18:30.245Z",
+      "createdBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b",
+      "deletedAt": "2025-11-14T19:39:43.522Z",
+      "deletedBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b",
+      "updatedAt": "2025-11-14T19:39:47.264Z",
+      "updatedBy": "6fb8620a-c96b-4efa-bac4-66a8c7d0480b"
+    }
+  ]
+}
